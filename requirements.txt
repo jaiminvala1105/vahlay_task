@@ -1,0 +1,34 @@
+Project Requirements
+
+Runtime Environment:
+- Node.js (Latest LTS recommended, e.g., v18+ or v20+)
+- npm (comes with Node.js)
+
+Backend Dependencies (vahlay/backend):
+- cors: ^2.8.5
+- express: ^5.1.0
+- fs-extra: ^11.3.2
+
+Frontend Dependencies (vahlay/frontend):
+- react: ^18.3.1
+- react-dom: ^18.3.1
+- axios: ^1.7.2
+
+Frontend Dev Dependencies:
+- vite: ^5.3.1
+- @vitejs/plugin-react: ^4.3.1
+- eslint: ^8.57.0
+- eslint-plugin-react: ^7.34.2
+- eslint-plugin-react-hooks: ^4.6.2
+- eslint-plugin-react-refresh: ^0.4.7
+- @types/react: ^18.3.3
+- @types/react-dom: ^18.3.0
+
+Installation Instructions:
+1. Backend:
+   cd backend
+   npm install
+
+2. Frontend:
+   cd frontend
+   npm install
